@@ -1,0 +1,48 @@
+.calendar-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.calendar-day {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #f8f8f8;
+  transition: 0.3s;
+}
+
+.calendar-day:hover {
+  background: #d8eaff;
+}
+
+.has-event {
+  background: #b3e6ff;
+  font-weight: bold;
+}
+
+.selected {
+  border: 2px solid #007bff;
+  background: #cfe2ff;
+}
+
+.event-section {
+  margin-top: 30px;
+}
+
+.event-card {
+  background: #f1f9ff;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px auto;
+  width: 60%;
+  border: 1px solid #007bff;
+}
